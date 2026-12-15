@@ -30,11 +30,11 @@ I also took help from AI to understand concepts and fix errors. I wrote and ran 
 The notebook has all my code and notes.
 
 ## Dataset Source and License
-Dataset : Superstore Sales
-Source: Kaggle
-Dataset link: [Superstore Sales Dataset on Kaggle] (https://www.kaggle.com/datasets/ishanshrivastava28/superstore-sales)
-Dataset creator: ishanshrivastava28
-License: Open Database License (ODbL) and Database Contents License (DbCL).
+-Dataset : Superstore Sales
+-Source: Kaggle
+-Dataset link: [Superstore Sales Dataset on Kaggle] (https://www.kaggle.com/datasets/ishanshrivastava28/superstore-sales)
+-Dataset creator: ishanshrivastava28
+-License: Open Database License (ODbL) and Database Contents License (DbCL).
 
 The dataset is used for learning and educational purposes.
   
